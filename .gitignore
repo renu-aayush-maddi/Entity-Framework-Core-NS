@@ -1,0 +1,11 @@
+NotificationBLLibrary/bin/
+NotificationBLLibrary/obj/
+
+NotificationDALLibrary/bin/
+NotificationDALLibrary/obj/
+
+NotificationFEApplication/bin/
+NotificationFEApplication/obj/
+
+NotificationModelLibrary/bin/
+NotificationModelLibrary/obj/
